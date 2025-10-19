@@ -5,6 +5,9 @@
 ## Функциональность
 
 - Класс Book для представления книг
+- Класс Library для управления коллекцией книг
+- Поиск книг по автору
+- Добавление и получение книг
 
 ## Установка
 
@@ -15,6 +18,8 @@
 
 ```python
 from books import Book
+from library import Library
 
+library = Library()
 book = Book("Преступление и наказание", "Ф.М. Достоевский")
-print(book.get_info())
+library.add_book(book)
